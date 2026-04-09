@@ -1,7 +1,7 @@
 public class GFG{
     public static void main(String[] args){
         
-        int m = 10, n = 5;
+        int m = 9, n = 5;
         System.out.println("Before swapping: m = " + m + ", n = " + n);
 
         int temp = m;
